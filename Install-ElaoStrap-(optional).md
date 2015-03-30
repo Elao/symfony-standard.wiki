@@ -1,6 +1,3 @@
-Install ElaoStrap (optional)
----
-
 Install the ElaoStrap theme bundle for Symfony: [ElaoStrap](https://github.com/Elao/ElaoThemeElaoStrapBundle)
 
 Update your /package.json. Here's an example:
