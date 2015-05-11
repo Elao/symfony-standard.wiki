@@ -46,3 +46,13 @@ Under the section `# Cmnd alias specification`, add the following lines
 Then in `# User privilege specification` section, append the following line underneath `%admin  ALL=(ALL) ALL`
 
     %admin	ALL=(root) NOPASSWD: VAGRANT_EXPORTS_ADD, VAGRANT_NFSD, VAGRANT_EXPORTS_REMOVE
+
+### Cache & log directories in Vagrant environment
+
+In Vagrant environment, cache and logs are not in Symfony tree:
+
+    /srv/<project-name>/symfony/var/cache|logs/
+
+But here:
+
+    /srv/<project-name>/var/cache|logs/
